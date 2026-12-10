@@ -99,6 +99,7 @@
     podman-compose
     ollama
     opencode
+    code-cursor
   ];
 
   # ── Programas ─────────────────────────────────────────────────────────────
