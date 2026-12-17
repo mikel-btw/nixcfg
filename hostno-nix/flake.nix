@@ -8,7 +8,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     ik-llama = {
-      url = "github:ikawrakow/ik_llama.cpp?submodules=1";
+      url = "github:ikawrakow/ik_llama.cpp";
     };
   };
 
