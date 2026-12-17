@@ -1,4 +1,4 @@
-{ config, pkgs, ik-llama, ... }:
+{ config, pkgs, ... }:
 {
   home.username = "mikel";
   home.homeDirectory = "/home/mikel";
@@ -9,7 +9,6 @@
     ripgrep
     fd
     bat
-    ik-llama.packages.${pkgs.system}.default
   ];
 
   programs.neovim = {

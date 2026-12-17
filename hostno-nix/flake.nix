@@ -7,12 +7,9 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    ik-llama = {
-      url = "github:ikawrakow/ik_llama.cpp";
-    };
   };
 
-  outputs = { nixpkgs, home-manager, ik-llama, ... }:
+  outputs = { nixpkgs, home-manager, ... }:
   let
     system = "x86_64-linux";
     pkgs = nixpkgs.legacyPackages.${system};
@@ -20,13 +17,11 @@
     homeConfigurations.gentoo-btw = home-manager.lib.homeManagerConfiguration {
       inherit pkgs;
       modules = [ ./default.nix ];
-      extraSpecialArgs = { inherit ik-llama; };
     };
 
     homeConfigurations.void-btw = home-manager.lib.homeManagerConfiguration {
       inherit pkgs;
       modules = [ ./default.nix ];
-      extraSpecialArgs = { inherit ik-llama; };
     };
   };
 }
