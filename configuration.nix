@@ -105,6 +105,10 @@
   # ── Programas ─────────────────────────────────────────────────────────────
   programs.firefox.enable = true;
 
+    # ── Steam ───────────────────────────────────────────────────────────────
+  programs.steam.enable = true;
+  hardware.graphics.enable32Bit = true;
+
   # Permite paquetes con licencias no libres (necesario para broadcom_sta, vscode, arduino)
   nixpkgs.config.allowUnfree = true;
   nixpkgs.config.permittedInsecurePackages = [ "broadcom-sta-6.30.223.271-63-6.12.112" ];
