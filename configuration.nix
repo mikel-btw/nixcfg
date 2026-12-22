@@ -108,6 +108,7 @@
     # ── Steam ───────────────────────────────────────────────────────────────
   programs.steam.enable = true;
   hardware.graphics.enable32Bit = true;
+  programs.steam.dedicatedServer.openFirewall = true;
 
   # Permite paquetes con licencias no libres (necesario para broadcom_sta, vscode, arduino)
   nixpkgs.config.allowUnfree = true;
