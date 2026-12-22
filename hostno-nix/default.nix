@@ -8,6 +8,8 @@
     ripgrep
     fd
     bat
+    tailscale
+    llama-cpp
   ];
 
   programs.neovim = {
