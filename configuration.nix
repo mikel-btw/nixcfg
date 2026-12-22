@@ -105,10 +105,21 @@
   # ── Programas ─────────────────────────────────────────────────────────────
   programs.firefox.enable = true;
 
-    # ── Steam ───────────────────────────────────────────────────────────────
+  # ── Steam ─────────────────────────────────────────────────────────────────
   programs.steam.enable = true;
   hardware.graphics.enable32Bit = true;
   programs.steam.dedicatedServer.openFirewall = true;
+
+  # ── Flatpak ───────────────────────────────────────────────────────────────
+  services.flatpak.enable = true;
+
+  systemd.services.flatpak-repo = {
+    wantedBy = [ "multi-user.target" ];
+    path = [ pkgs.flatpak ];
+    script = ''
+      flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+    '';
+  };
 
   # Permite paquetes con licencias no libres (necesario para broadcom_sta, vscode, arduino)
   nixpkgs.config.allowUnfree = true;
