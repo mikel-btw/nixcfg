@@ -10,6 +10,7 @@
     bat
     tailscale
     llama-cpp
+    open-webui
   ];
 
   programs.neovim = {
